@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "elementaldimensions:terra_ore",
+    "elementaldimensions:aerial_ore",
+    "elementaldimensions:inferno_ore",
+    "elementaldimensions:oceanic_ore"
+  ]
+}

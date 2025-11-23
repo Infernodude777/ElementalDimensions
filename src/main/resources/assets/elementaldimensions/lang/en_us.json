@@ -8,7 +8,28 @@
   "item.elementaldimensions.fire_ingot": "Fire Ingot",
   "item.elementaldimensions.air_ingot": "Air Ingot",
 
+  "item.elementaldimensions.ash_walker": "Ash Walker",
+  "item.elementaldimensions.tide_turner": "Tide Turner",
+  "item.elementaldimensions.bubble_glasses": "Bubble Glasses",
+  "item.elementaldimensions.tremor": "Tremor Stone",
+  "item.elementaldimensions.cloud_bottle": "Cloud Bottle",
+  "item.elementaldimensions.flame_dasher": "Flame Dasher",
+  "item.elementaldimensions.frost_gauntlet": "Frost Gauntlet",
+  "item.elementaldimensions.vine_whip": "Vine Whip",
+  "item.elementaldimensions.gust_booster": "Gust Booster",
+  "item.elementaldimensions.tornado_bottle": "Tornado Bottle",
+  "item.elementaldimensions.terra_elytra": "Terra Elytra",
+  "item.elementaldimensions.aquatic_elytra": "Aquatic Elytra",
+  "item.elementaldimensions.aerial_elytra": "Aerial Elytra",
+  "item.elementaldimensions.inferno_elytra": "Inferno Elytra",
+
   "block.elementaldimensions.air_lattice": "Air Lattice",
   "block.elementaldimensions.mossy_glass": "Mossy Glass",
-  "block.elementaldimensions.gaia_stone": "Gaia Stone"
+  "block.elementaldimensions.gaia_stone": "Gaia Stone",
+  "block.elementaldimensions.corrupted_earth": "Corrupted Earth",
+  "block.elementaldimensions.terra_ore": "Terra Ore",
+  "block.elementaldimensions.oceanic_ore": "Oceanic Ore",
+  "block.elementaldimensions.aerial_ore": "Aerial Ore",
+  "block.elementaldimensions.inferno_ore": "Inferno Ore",
+  "block.elementaldimensions.scorched_stone": "Scorched Stone"
 }

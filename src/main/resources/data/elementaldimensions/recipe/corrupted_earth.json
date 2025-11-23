@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "catagory": "building",
+    "ingredients": [
+        {
+          "item": "elementaldimensions:earth_essence"
+
+        },
+        {
+            "item": "minecraft:dirt"
+        }
+    ],
+    "result": {
+        "count": 2,
+        "id": "elementaldimensions:corrupted_earth"
+    }
+}

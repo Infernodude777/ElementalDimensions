@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "elementaldimensions:terra_ore",
+    "elementaldimensions:aerial_ore",
+    "elementaldimensions:inferno_ore",
+    "elementaldimensions:oceanic_ore",
+    "elementaldimensions:mossy_glass",
+    "elementaldimensions:gaia_stone",
+    "elementaldimensions:corrupted_earth",
+    "elementaldimensions:scorched_stone",
+    "elementaldimensions:air_lattice"
+  ]
+}

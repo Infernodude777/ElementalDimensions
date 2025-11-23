@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "catagory": "misc",
+  "key": {
+    "#": {
+      "item": "elementaldimensions:water_essence"
+    },
+    "!": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "!!!",
+    "!#!",
+    "!!!"
+  ],
+  "result": {
+    "count": 1,
+    "id": "elementaldimensions:ash_walker"
+  }
+}

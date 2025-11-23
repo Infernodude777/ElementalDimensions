@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "catagory": "building",
+    "ingredients": [
+        {
+          "item": "elementaldimensions:water_essence"
+
+        },
+        {
+            "item": "minecraft:spyglass"
+        },
+      {
+        "item": "minecraft:spyglass"
+      }
+
+    ],
+    "result": {
+        "count": 1,
+        "id": "elementaldimensions:bubble_glasses"
+    }
+}
